@@ -4,7 +4,7 @@ jobs:
   build-and-test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Compile strict C++17 & run 5-suite unit tests
         run: make all test
       - name: Run non-interactive showcase demo
