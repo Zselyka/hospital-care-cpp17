@@ -1,0 +1,5 @@
+hospital_care
+test_hospital
+*.o
+*.csv
+.DS_Store
