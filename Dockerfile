@@ -3,7 +3,7 @@
 # ==============================================================================
 # Stage 1: C++17 Builder & Unit Test Gate (multi-arch: linux/arm64 & linux/amd64)
 # ==============================================================================
-FROM alpine:3.21 AS builder
+FROM alpine:3.25 AS builder
 
 RUN apk add --no-cache g++ make
 
@@ -19,7 +19,7 @@ RUN make all test
 # ==============================================================================
 # Stage 2: Minimal Non-Root Alpine Runtime
 # ==============================================================================
-FROM alpine:3.21 AS runtime
+FROM alpine:3.25 AS runtime
 
 RUN apk add --no-cache libstdc++ \
     && adduser -D -H -u 10001 hospital
