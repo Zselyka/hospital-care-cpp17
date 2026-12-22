@@ -1,5 +1,11 @@
 # Hospital Patient Care Management System (`hospital-care-cpp17`)
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/hospital-care-cpp17/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/hospital-care-cpp17/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/hospital-care-cpp17?style=flat-square&color=1F4E79)](https://github.com/Zselyka/hospital-care-cpp17/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![C%2B%2B17](https://img.shields.io/badge/C%2B%2B17-Rule--of--Five%20%7C%204%20Manual%20ADTs-00599C?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/hospital-care-cpp17-and-quizmaster-fullstack/)
+
+> **Companion Technical Case Study**: [Hospital Care C++17 & Full-Stack Architecture Writeup](https://khgan.com/writing/hospital-care-cpp17-and-quizmaster-fullstack/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 A clean, portable, cross-platform **C++17** refactor of the four-department Hospital Patient Care Management System—highlighting the **Medical Supply Manager (`SupplyStack`)** LIFO stack module with bounded capacity, low-stock/expiry alerting, and atomic RFC-4180 CSV persistence.
 
 ## Four-Department Data Structure Architecture
